@@ -4,6 +4,26 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
+<script>
+/* Demo expiry: this demo stops working after 2 December 2026, 02:00 AM Pakistan time (Asia/Karachi, UTC+5). */
+(function () {
+  var EXPIRY_UTC = Date.UTC(2026, 11, 1, 21, 0, 0); /* = 2026-12-02 02:00 Asia/Karachi */
+  if (Date.now() >= EXPIRY_UTC) {
+    document.documentElement.classList.add("demo-expired");
+    document.addEventListener("DOMContentLoaded", function () {
+      document.title = "Demo expired";
+      document.body.innerHTML =
+        '<main style="visibility:visible;position:fixed;inset:0;z-index:9999;background:#2A1A13;color:#F7ECDF;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 24px;font-family:Jost,system-ui,sans-serif;">' +
+          '<div style="width:56px;height:1px;background:#E9B949;margin-bottom:28px;"></div>' +
+          '<h1 style="font-family:\'Cormorant Garamond\',Georgia,serif;font-weight:600;font-size:clamp(2rem,7vw,3rem);line-height:1.15;margin:0 0 14px;">This demo has expired.</h1>' +
+          '<p style="font-size:1rem;line-height:1.6;color:#D9C3AE;margin:0;max-width:420px;">This demo link was active for a limited time. Please contact Qliqora to view it again.</p>' +
+          '<div style="width:56px;height:1px;background:#E9B949;margin-top:28px;"></div>' +
+        '</main>';
+    });
+  }
+})();
+</script>
+<style>html.demo-expired body{visibility:hidden}</style>
 <link rel="icon" href="data:," />
 <title>Maxfair Beauty Art Saloon by Ayoub Khan — Multan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
