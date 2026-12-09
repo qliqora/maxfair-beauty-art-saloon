@@ -7,7 +7,7 @@
 <script>
 /* Demo expiry: this demo stops working after 7 December 2026, 24:00 Pakistan time (Asia/Karachi, UTC+5). */
 (function () {
-  var EXPIRY_UTC = Date.UTC(2026, 11, 7, 19, 0, 0); /* = 2026-12-08 00:00 Asia/Karachi */
+  var EXPIRY_UTC = Date.UTC(2026, 11, 10, 19, 0, 0); /* = 2026-12-11 00:00 Asia/Karachi */
   if (Date.now() >= EXPIRY_UTC) {
     document.documentElement.classList.add("demo-expired");
     document.addEventListener("DOMContentLoaded", function () {
